@@ -1,1 +1,1 @@
-https://example.com/
+https://yoman-store.vercel.app/
